@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+<h1>Registro de Trabajador</h1>
+<form method="get">
+<fieldset>
+    <legend>Datos Personales</legend>
+    <label for="">Foto</label>
+    <input type="file" accept="jpg">
+    <label for="nombre">Nombre: <input placeholder="Escriba su nombre aqui" name="nombre" type="text" requiredb></label>&nbsp;&nbsp;&nbsp;
+    <label for="apellido">Apellido: <input placeholder="Escriba su nombre aqui" name="apellido" type="text"required></label><br><br>
+   
+   <label for="">Identificacion:<input placeholder="ecriba su cedula" name="cedula" type="text" minlength="10" maxlength="10"></label>
+   
+    <div>
+        <label for="">Edad:<input placeholder="Escriba su edad aqui" name="Edad" type="number"></label>
+    </div>
+    <br>
+    <label for="">Fecha de nacimiento<input name="Fecha" type="date"></label>
+    <br><br>
+    <label for="">Sueldo<input placeholder="Escriba su Sueldo"  type="number" step="500"></label>
+    <br> <br>
+    <label for="">Sexo</label>
+    <label for="">Masculino<input type="radio" name="genero"></label>
+    <label for="">Femenino<input type="radio" name="genero"></label>
+<br><br>
+<label for="">Idiomas:</label>
+<br>
+<label for="">Español<input type="checkbox" name="Idioma"></label>
+<label for="">Ingles<input type="checkbox" name="Idioma"></label>
+<br>
+<label for="">Nacionalidad:
+<select name="" id="">
+
+    <option value="01">Ecuador</option>
+    <option value="01">Mexico</option>
+    <option value="01">Peru</option>
+</select>
+</label>
+    <button type="submit">Enviar Formulario </button>
+
+
+</fieldset>
+
+
+
+</form>
+
+
+    
+</body>
+</html>
